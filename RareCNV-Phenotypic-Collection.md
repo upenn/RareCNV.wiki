@@ -15,7 +15,7 @@
 
 Event name: demographics_arm_1
 
-Core Psychopathology assessment DOIs:
+**Core Psychopathology assessment DOIs**
 * The Child and Adolescent Psychiatric Assessment (Duke CAPA)
   - https://doi.org/10.1017/S003329170003498X
   - https://doi.org/10.1097/00004583-200001000-00015
