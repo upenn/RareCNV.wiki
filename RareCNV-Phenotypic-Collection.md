@@ -88,7 +88,9 @@ Medications are entered using RxNORM. Codings can be accessed at NCBO BioPortal:
 ### 2023-07-18
 
 Core Psychopathology updates:
-* New option added to Core Symptoms and "Any DSM-5 Diagnosis fields”: “3, Presumed absent because excluded or not mentioned”
+* New option added to Core Symptoms and "Any DSM-5 Diagnosis fields”
+  - “3, Presumed absent because excluded or not mentioned”
+
 * New Source Category Fields
   - psy_dep_source_category
   - psy_bpd_source_category
@@ -101,12 +103,15 @@ Core Psychopathology updates:
   - psy_id_source_category
   - psy_ld_source_category
 
-* Removed the following four fields:
-  - psy_adhd_core_1, psy_adhd_core_2, psy_adhd_core_3, psy_adhd_core_4 ->
-
 * Added
   - psy_adhd_core_1_core_2 (replaces psy_adhd_core_1 and psy_adhd_core_2)
   - psy_adhd_core_3_core_4 (replaces psy_adhd_core_3 and psy_adhd_core_4)
+
+* Removed
+  - psy_adhd_core_1
+  - psy_adhd_core_2
+  - psy_adhd_core_3
+  - psy_adhd_core_4
 
 ### 2022-05-20
 
