@@ -85,6 +85,14 @@ Medications are entered using RxNORM. Codings can be accessed at NCBO BioPortal:
 
 ## Changes
 
+### 2023-10-02
+
+Core Psychopathology update:
+
+* Added
+  - psy_asd_core_1
+  - psy_asd_core_2
+
 ### 2023-07-18
 
 Core Psychopathology updates:
