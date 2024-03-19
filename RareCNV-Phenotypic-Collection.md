@@ -85,6 +85,10 @@ Medications are entered using RxNORM. Codings can be accessed at NCBO BioPortal:
 
 ## Changes
 
+### 2024-03-19
+
+Removed the original IQ entry form completely (deprecated 2021-07-09): "Intelligence/IQ Measures"
+
 ### 2023-10-02
 
 Core Psychopathology update:
